@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b2b48" />
+      <stop offset="100%" stop-color="#0a1220" />
+    </linearGradient>
+    <!-- Shield Gradient -->
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3cc0ff" />
+      <stop offset="100%" stop-color="#2D9CDB" />
+    </linearGradient>
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  
+  <!-- Base Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  
+  <!-- Nest curves / shield foundation -->
+  <path d="M 176 340 C 210 390, 302 390, 336 340 C 316 355, 276 365, 256 365 C 236 365, 196 355, 176 340 Z" fill="#2D9CDB" opacity="0.3" filter="url(#glow)" />
+  <path d="M 156 320 C 200 390, 312 390, 356 320 C 326 340, 286 350, 256 350 C 226 350, 186 340, 156 320 Z" fill="#ffffff" opacity="0.15" />
+  
+  <!-- Main Shield -->
+  <path d="M 256 100 C 310 100, 370 120, 380 140 C 390 220, 370 320, 256 400 C 142 320, 122 220, 132 140 C 142 120, 202 100, 256 100 Z" fill="none" stroke="url(#shieldGrad)" stroke-width="18" stroke-linejoin="round" filter="url(#glow)" />
+        
+  <!-- Glowing Checkmark/Fidelity Indicator -->
+  <path d="M 206 246 L 241 281 L 316 196" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
