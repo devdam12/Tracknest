@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-primary-dark: #041632;
+  --color-primary-navy: #1b2b48;
+  --color-secondary-teal: #2D9CDB;
+  --color-surface-bg: #f8f9ff;
+  --color-outline-slate: #cbd5e1;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-surface-bg);
+  color: #0b1c30;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.soft-lift {
+  box-shadow: 0px 4px 12px rgba(27, 43, 72, 0.08);
+}
+
+.premium-gradient {
+  background: linear-gradient(135deg, #041632 0%, #1b2b48 100%);
+}
+
+.input-halo:focus-within {
+  box-shadow: 0 0 0 2px rgba(45, 156, 219, 0.2);
+}
+

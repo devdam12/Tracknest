@@ -1,0 +1,6 @@
+{
+  "name": "TrackNest",
+  "description": "An executive-grade personal life management platform designed for absolute clarity, security, and organized growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
